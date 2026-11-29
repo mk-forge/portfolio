@@ -160,6 +160,7 @@
   height: auto;
   aspect-ratio: 350 / 217;
   object-fit: contain;
+  color: transparent;
 }
 
 .stats .stats-light {

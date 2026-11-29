@@ -3,7 +3,8 @@
 </svelte:head>
 
 <script lang="ts">
-  import { DatabaseIcon, CubeIcon, PacmanIcon, BookOpenIcon, SquaresIntersectIcon, GemIcon, FilmIcon, PingPongIcon, IdCardIcon, ActivityIcon, BroomIcon, ExternalLinkIcon, DatabaseIconOriginal, CubeIconOriginal, PacmanIconOriginal, BookOpenIconOriginal, SquaresIntersectIconOriginal, GemIconOriginal, FilmIconOriginal, PingPongIconOriginal, IdCardIconOriginal, ActivityIconOriginal, BroomIconOriginal } from '$lib/assets/icons';
+  import { ExternalLinkIcon, DatabaseIcon, CubeIcon, PacmanIcon, BookOpenIcon, SquaresIntersectIcon, GemIcon, FilmIcon, PingPongIcon, IdCardIcon, ActivityIcon, BroomIcon, ChartScatterIcon,
+    DatabaseIconOriginal, CubeIconOriginal, PacmanIconOriginal, BookOpenIconOriginal, SquaresIntersectIconOriginal, GemIconOriginal, FilmIconOriginal, PingPongIconOriginal, IdCardIconOriginal, ActivityIconOriginal, BroomIconOriginal, ChartScatterIconOriginal } from '$lib/assets/icons';
   import { TabPanelScrollbar } from '$lib/components';
   import { marked } from 'marked';
   import { gfmAlert } from 'marked-gfm-alert';
@@ -18,8 +19,9 @@
     { label: 'E-Learning Platform', icon: BookOpenIcon, iconOriginal: BookOpenIconOriginal, repoUrl: 'https://github.com/mk-forge/e-learning-platform', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/e-learning-platform/main/README.md', isFork: false },
     { label: 'RenderForge', icon: CubeIcon, iconOriginal: CubeIconOriginal, repoUrl: 'https://github.com/mk-forge/render-forge', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/render-forge/main/README.md', isFork: false },
     { label: 'Portfolio', icon: IdCardIcon, iconOriginal: IdCardIconOriginal, repoUrl: 'https://github.com/mk-forge/portfolio', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/portfolio/main/README.md', isFork: false },
-    { label: 'Table Tennis Manager', icon: PingPongIcon, iconOriginal: PingPongIconOriginal, repoUrl: 'https://github.com/mk-forge/table-tennis-manager', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/table-tennis-manager/main/README.md', isFork: false },
+    { label: 'KNN Classifier', icon: ChartScatterIcon, iconOriginal: ChartScatterIconOriginal, repoUrl: 'https://github.com/mk-forge/knn-classifier', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/knn-classifier/main/README.md', isFork: false },
     { label: 'PAC-XON', icon: PacmanIcon, iconOriginal: PacmanIconOriginal, repoUrl: 'https://github.com/mk-forge/pac-xon', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/pac-xon/main/README.md', isFork: false },
+    { label: 'Table Tennis Manager', icon: PingPongIcon, iconOriginal: PingPongIconOriginal, repoUrl: 'https://github.com/mk-forge/table-tennis-manager', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/table-tennis-manager/main/README.md', isFork: false },
     { label: 'Set Intersection', icon: SquaresIntersectIcon, iconOriginal: SquaresIntersectIconOriginal, repoUrl: 'https://github.com/mk-forge/set-intersection', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/set-intersection/main/README.md', isFork: false },
     { label: 'Minecraft Gems Mod', icon: GemIcon, iconOriginal: GemIconOriginal, repoUrl: 'https://github.com/mk-forge/minecraft-gems-mod', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/minecraft-gems-mod/main/README.md', isFork: false },
     { label: 'ČSFD Extended', icon: FilmIcon, iconOriginal: FilmIconOriginal, repoUrl: 'https://github.com/mk-forge/csfd-extended', readmeUrl: 'https://raw.githubusercontent.com/mk-forge/csfd-extended/main/README.md', isFork: false },
