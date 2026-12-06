@@ -111,6 +111,7 @@ export { default as GLSLLogo } from './skills/glsl.svg';
 export { default as JavaFXLogo } from './skills/javafx.svg';
 export { default as SceneBuilderLogo } from './skills/scenebuilder.svg';
 export { default as OpenMPLogo } from './skills/openmp.svg';
+export { default as SemgrepLogo } from './skills/semgrep.svg';
 
 export { default as CLogoOriginal } from './skills/c-original.svg';
 export { default as CppLogoOriginal } from './skills/cpp-original.svg';
@@ -181,3 +182,4 @@ export { default as Web3FormsLogoOriginal } from './skills/web3forms-original.sv
 export { default as JavaFXLogoOriginal } from './skills/javafx-original.svg';
 export { default as SceneBuilderLogoOriginal } from './skills/scenebuilder-original.svg';
 export { default as OpenMPLogoOriginal } from './skills/openmp-original.svg';
+export { default as SemgrepLogoOriginal } from './skills/semgrep-original.svg';

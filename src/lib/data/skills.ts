@@ -9,7 +9,7 @@ export const skillCategories: Record<string, string[]> = {
   'Verzování': ['Git', 'GitHub', 'GitLab'],
   'Sestavení': ['GNU Make', 'Vite', 'npm', 'Maven', 'Gradle', 'SWIG', 'Emscripten'],
   'CI/CD': ['GitHub Actions', 'Dependabot'],
-  'Kvalita kódu': ['Doxygen', 'SonarQube', 'ESLint', 'Prettier'],
+  'Kvalita kódu': ['Doxygen', 'SonarQube', 'Semgrep', 'ESLint', 'Prettier'],
   'Optimalizace': ['esbuild', 'PurgeCSS', 'SVGO'],
   'Sítě': ['Postman', 'PuTTY', 'Packet Tracer'],
   'Návrh': ['Visual Paradigm', 'Scene Builder'],
