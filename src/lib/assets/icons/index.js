@@ -4,6 +4,7 @@ export { default as DarkModeIcon } from './ui/dark-mode.svg';
 export { default as MenuIcon } from './ui/menu.svg';
 export { default as MenuXIcon } from './ui/menu-x.svg';
 export { default as ArrowUpIcon } from './ui/arrow-up.svg';
+export { default as ArrowDownIcon } from './ui/arrow-down.svg';
 export { default as PaletteIconLight } from './ui/palette-light.svg';
 export { default as PaletteIconDark } from './ui/palette-dark.svg';
 export { default as BookOpenIcon } from './projects/book-open.svg';

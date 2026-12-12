@@ -3,7 +3,7 @@
 </svelte:head>
 
 <script lang="ts">
-  import { ExternalLinkIcon, DatabaseIcon, CubeIcon, PacmanIcon, BookOpenIcon, SquaresIntersectIcon, GemIcon, FilmIcon, PingPongIcon, IdCardIcon, ActivityIcon, BroomIcon, ChartScatterIcon,
+  import { ExternalLinkIcon, ArrowUpIcon, ArrowDownIcon, DatabaseIcon, CubeIcon, PacmanIcon, BookOpenIcon, SquaresIntersectIcon, GemIcon, FilmIcon, PingPongIcon, IdCardIcon, ActivityIcon, BroomIcon, ChartScatterIcon,
     DatabaseIconOriginal, CubeIconOriginal, PacmanIconOriginal, BookOpenIconOriginal, SquaresIntersectIconOriginal, GemIconOriginal, FilmIconOriginal, PingPongIconOriginal, IdCardIconOriginal, ActivityIconOriginal, BroomIconOriginal, ChartScatterIconOriginal } from '$lib/assets/icons';
   import { TabPanelScrollbar } from '$lib/components';
   import { marked } from 'marked';
@@ -33,9 +33,17 @@
   let readmes: Record<string, string> = $state({});
   let hydrated = $state(false);
   let tabPanelElement: HTMLDivElement | undefined = $state();
+  let tabListElement: HTMLDivElement | undefined = $state();
+  let canScrollUp = $state(false);
+  let canScrollDown = $state(false);
 
   onMount(() => {
     hydrated = true;
+    updateArrows();
+
+    let observer = new ResizeObserver(updateArrows);
+    if (tabListElement) observer.observe(tabListElement);
+    return () => observer.disconnect();
   });
 
   $effect(() => {
@@ -49,6 +57,16 @@
       }
     });
   });
+
+  function updateArrows() {
+    if (!tabListElement) return;
+    canScrollUp = tabListElement.scrollTop > 1;
+    canScrollDown = tabListElement.scrollTop + tabListElement.clientHeight < tabListElement.scrollHeight - 1;
+  }
+
+  function scrollTabs(direction: number) {
+    tabListElement?.scrollBy({ top: direction * tabListElement.clientHeight, behavior: 'smooth' });
+  }
 
   function openLinksInNewTab() {
     let links = document.querySelectorAll('.project-content a');
@@ -116,19 +134,28 @@
     </div>
 
     <div class="tabs-container">
-      <div class="tab-list">
-        {#each projects as project, i}
-          <button type="button" class="tab" class:active={activeTab == i} onclick={() => activeTab = i}>
-            <span class="tab-icon-wrapper">
-              <img src={project.icon} alt="" class="tab-icon tab-icon-mono"/>
-              <img src={project.iconOriginal} alt="" class="tab-icon tab-icon-color"/>
-            </span>
-            <span>{project.label} {#if project.isFork}<span class="tag">FORK</span>{/if}</span>
-            <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" class="repo-link-btn" title="Otevřít repozitář" onclick={(e) => e.stopPropagation()} tabindex="-1">
-              <img src={ExternalLinkIcon} alt="" class="tab-icon repo-icon"/>
-            </a>
-          </button>
-        {/each}
+      <div class="tab-list-wrapper">
+        <div class="tab-list" bind:this={tabListElement} onscroll={updateArrows}>
+          {#each projects as project, i}
+            <button type="button" class="tab" class:active={activeTab == i} onclick={() => activeTab = i}>
+              <span class="tab-icon-wrapper">
+                <img src={project.icon} alt="" class="tab-icon tab-icon-mono"/>
+                <img src={project.iconOriginal} alt="" class="tab-icon tab-icon-color"/>
+              </span>
+              <span>{project.label} {#if project.isFork}<span class="tag">FORK</span>{/if}</span>
+              <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" class="repo-link-btn" title="Otevřít repozitář" onclick={(e) => e.stopPropagation()} tabindex="-1">
+                <img src={ExternalLinkIcon} alt="" class="tab-icon repo-icon"/>
+              </a>
+            </button>
+          {/each}
+        </div>
+
+        <button type="button" class="scroll-arrow up" class:visible={canScrollUp} onclick={() => scrollTabs(-1)} tabindex="-1">
+          <img src={ArrowUpIcon} alt=""/>
+        </button>
+        <button type="button" class="scroll-arrow down" class:visible={canScrollDown} onclick={() => scrollTabs(1)} tabindex="-1">
+          <img src={ArrowDownIcon} alt=""/>
+        </button>
       </div>
 
       <TabPanelScrollbar>
