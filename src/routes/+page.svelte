@@ -44,7 +44,7 @@
 
     <div class="profile-card filter-card">
       <div class="profile-text">
-        <h1 class="heading"><span class="heading-prefix">></span> Dovednosti</h1>
+        <h2 class="skills"><span class="heading-prefix">></span> Dovednosti</h2>
         <div class="category-buttons">
           {#each categories as category}
             <button class="category-btn" class:active={activeCategory == category} onclick={() => activeCategory = category}>
