@@ -13,7 +13,7 @@ Personal website and developer portfolio built with SvelteKit.
 
 ## Overview
 
-I built this as my main developer portfolio, mainly to have a solid place to link from my CV and GitHub. Beyond just listing projects, I wanted the site itself to say something about how I write code, so I put extra care into details like the custom scrollbar behavior, the terminal-style heading hover effect and the asymmetric border radius used consistently across cards and inputs.
+I built this as my main developer portfolio, primarily to have a solid place to link from my CV and GitHub. Beyond just listing projects, I wanted the site itself to say something about how I write code, so I put extra care into details like the custom scrollbar behavior, the terminal-style heading hover effect and the asymmetric border radius used consistently across cards and inputs.
 
 ## Features
 
@@ -27,6 +27,7 @@ I built this as my main developer portfolio, mainly to have a solid place to lin
 - Contact form secured by hCaptcha and honeypot
 - Terminal-style headings with hover effect (`>` + blinking cursor)
 - Smooth animations and loading spinner
+- Custom error page
 - Fully responsive layout
 
 ## Tech stack
@@ -46,10 +47,10 @@ I built this as my main developer portfolio, mainly to have a solid place to lin
 
 ## Screenshots
 
-![Home mono page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/home-mono.png)
-![Home colorful page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/home-colorful.png)
+![Home page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/home.png)
 ![Projects page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/projects.png)
 ![Contact page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/contact.png)
+![Error page](https://raw.githubusercontent.com/mk-forge/portfolio/main/Screenshots/error.png)
 
 ## Credits
 
