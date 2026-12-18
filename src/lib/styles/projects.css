@@ -126,7 +126,7 @@
   border: 1px solid #d0d7de;
 }
 
-.project-content img[src*="shields.io"] {
+.project-content img[src*="shieldcn.dev"] {
   display: inline-block;
   margin: 0 -5px 0 0;
   max-width: none;
