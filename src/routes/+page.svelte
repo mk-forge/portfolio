@@ -37,8 +37,8 @@
         </p>
       </div>
       <div class="stats">
-        <img class="stats-dark" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mk-forge&layout=donut&langs_count=6&hide=html,css,swig,batchfile,makefile&theme=default&hide_title=true" width="350" height="217" alt="Top Languages" loading="lazy" decoding="async"/>
-        <img class="stats-light" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mk-forge&layout=donut&langs_count=6&hide=html,css,swig,batchfile,makefile&theme=one_dark_pro&hide_title=true" width="350" height="217" alt="Top Languages" loading="lazy" decoding="async"/>
+        <img class="stats-dark" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mk-forge&layout=donut&langs_count=6&hide=html,css,swig,batchfile,makefile&theme=default&hide_title=true" width="350" height="217" alt="Top Languages" loading="lazy" decoding="async"/>
+        <img class="stats-light" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mk-forge&layout=donut&langs_count=6&hide=html,css,swig,batchfile,makefile&theme=default&hide_title=true" width="350" height="217" alt="Top Languages" loading="lazy" decoding="async"/>
       </div>
     </div>
 
