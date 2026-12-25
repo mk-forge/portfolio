@@ -404,6 +404,7 @@ body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Next.js"],
 body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Blazor"],
 body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JavaFX"],
 body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="OpenMP"],
+body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JUnit"],
 body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Gradle"] {
   filter: brightness(0) invert(1);
 }
@@ -471,6 +472,7 @@ body.dark.colorful .logo-wrapper .logo-hover[alt="Next.js"],
 body.dark.colorful .logo-wrapper .logo-hover[alt="Blazor"],
 body.dark.colorful .logo-wrapper .logo-hover[alt="JavaFX"],
 body.dark.colorful .logo-wrapper .logo-hover[alt="OpenMP"],
+body.dark.colorful .logo-wrapper .logo-hover[alt="JUnit"],
 body.dark.colorful .logo-wrapper .logo-hover[alt="Gradle"] {
   filter: brightness(0) invert(1);
 }

@@ -10,13 +10,14 @@ export const skillCategories: Record<string, string[]> = {
   'Sestavení': ['GNU Make', 'Vite', 'npm', 'Maven', 'Gradle', 'SWIG', 'Emscripten'],
   'CI/CD': ['GitHub Actions', 'Dependabot'],
   'Kvalita kódu': ['Doxygen', 'SonarQube', 'Semgrep', 'ESLint', 'Prettier'],
+  'Testování': ['JUnit', 'Postman'],
   'Optimalizace': ['esbuild', 'PurgeCSS', 'SVGO'],
-  'Sítě': ['Postman', 'PuTTY', 'Packet Tracer'],
+  'Sítě': ['PuTTY', 'Packet Tracer'],
   'Návrh': ['Visual Paradigm', 'Scene Builder'],
   'Operační systémy': ['Windows', 'Linux', 'Android'],
   'Nasazení': ['Cloudflare', 'Netlify', 'Render'],
   'Formuláře': ['Formspree', 'Web3Forms'],
-  'Služby': ['Make', 'ntfy', 'AWT', 'hCaptcha'],
+  'Služby': ['Make', 'ntfy', 'AWT', 'hCaptcha', 'Shizuku'],
   'Kontejnerizace': ['Docker'],
   'Virtualizace': ['VirtualBox', 'VMware']
 };
