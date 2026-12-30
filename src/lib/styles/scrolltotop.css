@@ -36,15 +36,15 @@
     filter: invert(1);
 }
 
-body.dark .scroll-top {
+html.dark .scroll-top {
     background: #f0f0f0;
 }
 
-body.dark .scroll-top:focus-visible {
+html.dark .scroll-top:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 2px;
 }
 
-body.dark .scroll-top img {
+html.dark .scroll-top img {
     filter: invert(0);
 }

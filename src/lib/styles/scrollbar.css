@@ -35,7 +35,7 @@
   --os-handle-perpendicular-size: 14px;
 }
 
-body.dark .scroll-container .os-theme-light {
+html.dark .scroll-container .os-theme-light {
   --os-handle-bg: #3a3a3a;
   --os-handle-bg-hover: #5a5a5a;
   --os-handle-bg-active: #5a5a5a;

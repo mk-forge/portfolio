@@ -206,47 +206,47 @@
   display: none;
 }
 
-body.dark .profile-card {
+html.dark .profile-card {
   background: #2a2a2a;
   border-color: #30363d;
 }
 
-body.dark .skills-card-wide {
+html.dark .skills-card-wide {
   background: #2a2a2a;
   border-color: #30363d;
 }
 
-body.dark .skills-section h3 {
+html.dark .skills-section h3 {
   color: #aaaaaa;
 }
 
-body.dark .skill-item .custom-logo {
+html.dark .skill-item .custom-logo {
   filter: brightness(0) invert(1);
 }
 
-body.dark .skills-card-wide:hover, body.dark .profile-card:hover {
+html.dark .skills-card-wide:hover, html.dark .profile-card:hover {
   box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
 }
 
-body.dark .stats .stats-light {
+html.dark .stats .stats-light {
   display: block;
 }
 
-body.dark .stats .stats-dark {
+html.dark .stats .stats-dark {
   display: none;
 }
 
-body.dark .category-btn {
+html.dark .category-btn {
   background: #2a2a2a;
   border-color: #30363d;
   color: #c9d1d9;
 }
 
-body.dark .category-btn:hover {
+html.dark .category-btn:hover {
   background: #3a3a3a;
 }
 
-body.dark .category-btn.active {
+html.dark .category-btn.active {
   background: #c9d1d9;
   color: #1e1e1e;
   border-color: #c9d1d9;

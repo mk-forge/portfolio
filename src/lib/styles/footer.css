@@ -35,10 +35,10 @@
     display: block;
 }
 
-body.dark .footer {
+html.dark .footer {
     border-top-color: #30363d;
 }
 
-body.dark .footer-logo {
+html.dark .footer-logo {
     filter: brightness(0) invert(1);
 }

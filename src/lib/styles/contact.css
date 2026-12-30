@@ -81,27 +81,27 @@
   width: 0;
 }
 
-body.dark .contact-page .subtitle {
+html.dark .contact-page .subtitle {
   color: #aaaaaa;
 }
 
-body.dark .contact-page input, body.dark .contact-page textarea {
+html.dark .contact-page input, html.dark .contact-page textarea {
   background: #2d2d2d;
   border-color: #555555;
   color: #e0e0e0;
 }
 
-body.dark .contact-page button {
+html.dark .contact-page button {
   background: #f0f0f0;
   color: #1e1e1e;
 }
 
-body.dark .contact-page button:focus-visible {
+html.dark .contact-page button:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 2px;
 }
 
-body.dark .contact-page hr {
+html.dark .contact-page hr {
   border-top-color: #444444;
 }
 

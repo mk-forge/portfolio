@@ -11,17 +11,30 @@
     let theme = localStorage.getItem('theme');
     if (theme == 'dark') {
       isDark = true;
-      document.body.classList.add('dark');
+      document.documentElement.classList.add('dark');
     } else if (theme == 'light') {
       isDark = false;
-      document.body.classList.remove('dark');
+      document.documentElement.classList.remove('dark');
     }
   });
 
   function toggleTheme() {
     isDark = !isDark;
-    document.body.classList.toggle('dark', isDark);
     localStorage.setItem('theme', isDark ? 'dark' : 'light');
+
+    let root = document.documentElement;
+    function applyTheme() {
+      root.classList.add('theme-switch');
+      root.classList.toggle('dark', isDark);
+      root.offsetHeight; // Disable transitions during theme switch
+      root.classList.remove('theme-switch');
+    }
+
+    if (document.startViewTransition) {
+      document.startViewTransition(applyTheme);
+    } else {
+      applyTheme();
+    }
   }
 
   function closeMenu() {

@@ -1,3 +1,11 @@
+html.theme-switch *, html.theme-switch *::before, html.theme-switch *::after {
+  transition: none;
+}
+
+html::view-transition-old(root), html::view-transition-new(root) {
+  animation-duration: 0.2s;
+}
+
 :focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;
@@ -8,7 +16,6 @@ body {
   color: #1e1e2e;
   font-family: 'Geist Mono', monospace;
   margin: 0;
-  transition: background 0.2s ease, color 0.2s ease;
 }
 
 input, textarea, button {
@@ -161,43 +168,43 @@ nav a.active::before {
   opacity: 0.7;
 }
 
-body.colorful .theme-logo-mono {
+html.colorful .theme-logo-mono {
   display: none;
 }
 
-body.colorful .theme-logo-color {
+html.colorful .theme-logo-color {
   display: block;
 }
 
-body.colorful .logo-wrapper .logo-default, .skill-item:hover .logo-wrapper .logo-default {
+html.colorful .logo-wrapper .logo-default, .skill-item:hover .logo-wrapper .logo-default {
   opacity: 0;
 }
 
-body.colorful .logo-wrapper .logo-hover, .skill-item:hover .logo-wrapper .logo-hover {
+html.colorful .logo-wrapper .logo-hover, .skill-item:hover .logo-wrapper .logo-hover {
   opacity: 1;
 }
 
-body.colorful .skill-item.disabled .logo-wrapper .logo-default {
+html.colorful .skill-item.disabled .logo-wrapper .logo-default {
   opacity: 1;
 }
 
-body.colorful .skill-item.disabled .logo-wrapper .logo-hover {
+html.colorful .skill-item.disabled .logo-wrapper .logo-hover {
   opacity: 0;
 }
 
-body.colorful .tab-icon-mono, .tab:hover .tab-icon-mono {
+html.colorful .tab-icon-mono, .tab:hover .tab-icon-mono {
   opacity: 0;
 }
 
-body.colorful .tab-icon-color, .tab:hover .tab-icon-color {
+html.colorful .tab-icon-color, .tab:hover .tab-icon-color {
   opacity: 1;
 }
 
-body.colorful .hamburger-icon-mono {
+html.colorful .hamburger-icon-mono {
   display: none;
 }
 
-body.colorful .hamburger-icon-color {
+html.colorful .hamburger-icon-color {
   display: block;
 }
 
@@ -321,176 +328,176 @@ body.colorful .hamburger-icon-color {
   margin: 0;
 }
 
-body.dark .info-box {
+html.dark .info-box {
   background: rgba(66, 133, 244, 0.12);
   border-left-color: #4285f4;
   color: #4285f4;
 }
 
-body.dark .success-box {
+html.dark .success-box {
   background: rgba(102, 187, 106, 0.12);
   border-left-color: #66bb6a;
   color: #66bb6a;
 }
 
-body.dark .error-box {
+html.dark .error-box {
   background: rgba(239, 83, 80, 0.12);
   border-left-color: #ef5350;
   color: #ef5350;
 }
 
-body.dark {
+html.dark body {
   background: #1e1e1e;
   color: #c9d1d9;
 }
 
-body.dark nav {
+html.dark nav {
   border-bottom-color: #30363d;
 }
 
-body.dark nav a:hover {
+html.dark nav a:hover {
   color: #a78bfa;
 }
 
-body.dark nav a.active {
+html.dark nav a.active {
   color: #a78bfa;
 }
 
-body.dark nav a.active::before {
+html.dark nav a.active::before {
   color: #a78bfa;
 }
 
-body.dark .heading:hover {
+html.dark .heading:hover {
   color: #a78bfa;
 }
 
-body.dark .heading:hover .heading-prefix {
+html.dark .heading:hover .heading-prefix {
   color: #a78bfa;
 }
 
-body.dark .heading:hover::after {
+html.dark .heading:hover::after {
   color: #a78bfa;
 }
 
-body.dark .palette-light {
+html.dark .palette-light {
   display: none;
 }
 
-body.dark .palette-dark {
+html.dark .palette-dark {
   display: block;
 }
 
-body.dark .tag {
+html.dark .tag {
   background: rgba(255, 255, 255, 0.07);
 }
 
-body.dark .skill-item:hover .logo-wrapper .logo-default {
+html.dark .skill-item:hover .logo-wrapper .logo-default {
   opacity: 0;
 }
 
-body.dark .skill-item:hover .logo-wrapper .logo-hover {
+html.dark .skill-item:hover .logo-wrapper .logo-hover {
   opacity: 1;
   filter: brightness(1);
 }
 
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Bash"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Django"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Prisma"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Cordova"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Tampermonkey"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="GitHub"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Netlify"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Next.js"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Blazor"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JavaFX"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="OpenMP"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JUnit"],
-body.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Gradle"] {
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Bash"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Django"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Prisma"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Cordova"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Tampermonkey"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="GitHub"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Netlify"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Next.js"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Blazor"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JavaFX"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="OpenMP"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="JUnit"],
+html.dark .skill-item:hover .logo-wrapper .logo-hover[alt="Gradle"] {
   filter: brightness(0) invert(1);
 }
 
-body.dark .tab:hover .tab-icon-mono {
+html.dark .tab:hover .tab-icon-mono {
   opacity: 0;
 }
 
-body.dark .tab:hover .tab-icon-color {
+html.dark .tab:hover .tab-icon-color {
   opacity: 1;
   filter: brightness(1);
 }
 
-body.dark .theme-logo-mono {
+html.dark .theme-logo-mono {
   filter: brightness(0) invert(1);
 }
 
-body.dark .theme-logo-color {
+html.dark .theme-logo-color {
   filter: none;
 }
 
-body.dark .mobile-menu {
+html.dark .mobile-menu {
   background: #1e1e1e;
   border-bottom-color: #30363d;
 }
 
-body.dark .hamburger-icon {
+html.dark .hamburger-icon {
   filter: brightness(0) invert(1);
 }
 
-body.dark.colorful .theme-logo-mono {
+html.dark.colorful .theme-logo-mono {
   display: none;
 }
 
-body.dark.colorful .theme-logo-color {
+html.dark.colorful .theme-logo-color {
   display: block;
   filter: none;
 }
 
-body.dark.colorful .logo-wrapper .logo-default {
+html.dark.colorful .logo-wrapper .logo-default {
   opacity: 0;
 }
 
-body.dark.colorful .logo-wrapper .logo-hover {
+html.dark.colorful .logo-wrapper .logo-hover {
   opacity: 1;
   filter: brightness(1);
 }
 
-body.dark.colorful .skill-item.disabled .logo-wrapper .logo-default {
+html.dark.colorful .skill-item.disabled .logo-wrapper .logo-default {
   opacity: 1;
 }
 
-body.dark.colorful .skill-item.disabled .logo-wrapper .logo-hover {
+html.dark.colorful .skill-item.disabled .logo-wrapper .logo-hover {
   opacity: 0;
 }
 
-body.dark.colorful .logo-wrapper .logo-hover[alt="Bash"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Django"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Prisma"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Cordova"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Tampermonkey"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="GitHub"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Netlify"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Next.js"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Blazor"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="JavaFX"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="OpenMP"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="JUnit"],
-body.dark.colorful .logo-wrapper .logo-hover[alt="Gradle"] {
+html.dark.colorful .logo-wrapper .logo-hover[alt="Bash"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Django"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Prisma"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Cordova"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Tampermonkey"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="GitHub"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Netlify"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Next.js"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Blazor"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="JavaFX"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="OpenMP"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="JUnit"],
+html.dark.colorful .logo-wrapper .logo-hover[alt="Gradle"] {
   filter: brightness(0) invert(1);
 }
 
-body.dark.colorful .tab-icon-mono {
+html.dark.colorful .tab-icon-mono {
   opacity: 0;
 }
 
-body.dark.colorful .tab-icon-color {
+html.dark.colorful .tab-icon-color {
   opacity: 1;
   filter: brightness(1);
 }
 
-body.dark.colorful .hamburger-icon-mono {
+html.dark.colorful .hamburger-icon-mono {
   display: none;
 }
 
-body.dark.colorful .hamburger-icon-color {
+html.dark.colorful .hamburger-icon-color {
   display: block;
   filter: none;
 }
@@ -532,7 +539,7 @@ body.dark.colorful .hamburger-icon-color {
     display: flex;
   }
 
-  body.dark nav {
+  html.dark nav {
     background: #1e1e1e;
     border-bottom-color: #30363d;
   }

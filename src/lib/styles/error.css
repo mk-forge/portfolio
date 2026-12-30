@@ -50,17 +50,17 @@
   outline-offset: 2px;
 }
 
-body.dark .error-card {
+html.dark .error-card {
   background: #2a2a2a;
   border-color: #30363d;
 }
 
-body.dark .error-link {
+html.dark .error-link {
   background: #f0f0f0;
   color: #1e1e1e;
 }
 
-body.dark .error-link:focus-visible {
+html.dark .error-link:focus-visible {
   outline-color: #ffffff;
 }
 

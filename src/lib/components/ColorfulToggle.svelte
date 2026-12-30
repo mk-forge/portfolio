@@ -6,12 +6,12 @@
 
   onMount(() => {
     colorful = localStorage.getItem('colorful') == 'true';
-    document.body.classList.toggle('colorful', colorful);
+    document.documentElement.classList.toggle('colorful', colorful);
   });
 
   function toggleColorful() {
     colorful = !colorful;
-    document.body.classList.toggle('colorful', colorful);
+    document.documentElement.classList.toggle('colorful', colorful);
     localStorage.setItem('colorful', colorful ? 'true' : 'false');
   }
 </script>
